@@ -9,8 +9,10 @@ package com.mycompany.practica.modelo;
  * @author hp
  */
 public class Pais {
+    
     private String nombre;
     private String capital;
+    private int idPais;
 
     public Pais() {
     }
@@ -35,10 +37,21 @@ public class Pais {
     public void setCapital(String capital) {
         this.capital = capital;
     }
+    public int getIdPais() {
+    return idPais;
+    }
+    public void setIdPais(int idPais) {
+    this.idPais = idPais;
+    
+    }
 
     @Override
     public String toString() {
         return "\n"+"-----Pais-----" +"\n"+ "nombre=" + nombre + "\n capital=" + capital;
+    }
+
+    public String getId() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
   
     
